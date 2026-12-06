@@ -18,7 +18,9 @@ More details:
 - https://en.wikipedia.org/wiki/Kabyle_language
 - https://en.wikipedia.org/wiki/Berber_languages
 - https://www.omniglot.com/writing/kabyle.php
-
 - Keyboard: https://www.lexilogos.com/keyboard/tamazight_latin.htm
 - Translation app: https://www.tasuqilt.com/translate/
-
+Download Tasuqil mobile app:
+- Google Play (Android) : https://play.google.com/store/apps/details?id=com.mycompany.tasukilt
+- App Store (iOS): https://apps.apple.com/ga/app/tasuqilt/id6450562608
+- QR code: https://tasuqilt.com/mobileapp
