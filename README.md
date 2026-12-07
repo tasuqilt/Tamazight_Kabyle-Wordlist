@@ -22,7 +22,7 @@ More details:
 - Translation app: https://www.tasuqilt.com/translate/
 
   
-Download Tasuqil mobile app:
+Download Tasuqilt mobile app:
 - Google Play (Android) : https://play.google.com/store/apps/details?id=com.mycompany.tasukilt
 - App Store (iOS): https://apps.apple.com/ga/app/tasuqilt/id6450562608
 - QR code: https://tasuqilt.com/mobileapp
